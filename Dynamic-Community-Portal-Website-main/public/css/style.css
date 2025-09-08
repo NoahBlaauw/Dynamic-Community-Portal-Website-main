@@ -1,0 +1,211 @@
+:root {
+  --primary: #475C7A;
+  --secondary: #685D79;
+  --accent-1: #A6CC82;
+  --accent-2: #FCBB6D;
+  --accent-3: #D8737F;
+  --light: #f8f9fa;
+  --dark: #333;
+}
+
+/* Basic Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  line-height: 1.6;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  background-color: #ffffff;
+}
+
+/* Navbar styling */
+.navbar {
+  background-color: var(--primary) !important;
+}
+
+.navbar-dark .navbar-nav .nav-link {
+  color: rgba(255, 255, 255, 0.9);
+  transition: color 0.3s ease;
+}
+
+.navbar-dark .navbar-nav .nav-link:hover {
+  color: var(--accent-2);
+}
+
+/* Hero section */
+.hero {
+  background: linear-gradient(135deg, var(--primary) 0%, var(--secondary) 100%);
+  padding: 80px 20px;
+  text-align: center;
+  color: white;
+}
+
+.hero h1 {
+  font-size: 3em;
+  margin-bottom: 20px;
+  font-weight: 700;
+}
+
+.hero p {
+  font-size: 1.4em;
+  opacity: 0.9;
+}
+
+/* Main content container */
+.main-container {
+  flex: 1;
+  margin-top: 30px;
+  margin-bottom: 30px;
+}
+
+/* Card styling */
+.card {
+  border: none;
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s, box-shadow 0.3s;
+  margin-bottom: 25px;
+  overflow: hidden;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+}
+
+.card-img-top {
+  height: 200px;
+  object-fit: cover;
+}
+
+.card-body {
+  padding: 1.5rem;
+}
+
+.card-title {
+  color: var(--primary);
+  margin-bottom: 0.75rem;
+}
+
+/* Team member cards */
+.team-card {
+  background-color: white;
+  border-radius: 8px;
+  padding: 1.5rem;
+  text-align: center;
+}
+
+.team-card h5 {
+  color: var(--primary);
+  margin-top: 1rem;
+}
+
+.team-card .badge {
+  background-color: var(--accent-2);
+  color: var(--dark);
+  font-weight: 500;
+}
+
+/* Buttons */
+.btn-primary {
+  background-color: var(--primary);
+  border-color: var(--primary);
+}
+
+.btn-primary:hover {
+  background-color: var(--secondary);
+  border-color: var(--secondary);
+}
+
+.btn-outline-primary {
+  color: var(--primary);
+  border-color: var(--primary);
+}
+
+.btn-outline-primary:hover {
+  background-color: var(--primary);
+  color: white;
+}
+
+.btn-accent {
+  background-color: var(--accent-2);
+  border-color: var(--accent-2);
+  color: var(--dark);
+}
+
+.btn-accent:hover {
+  background-color: #eaaa5c;
+  border-color: #eaaa5c;
+  color: var(--dark);
+}
+
+/* Forms */
+.form-control:focus {
+  border-color: var(--accent-2);
+  box-shadow: 0 0 0 0.25rem rgba(252, 187, 109, 0.25);
+}
+
+/* Footer */
+footer {
+  background-color: var(--primary);
+  color: white;
+  padding: 30px 0;
+  text-align: center;
+  margin-top: auto;
+}
+
+/* Event date badge */
+.date-badge {
+  background-color: var(--accent-2);
+  color: var(--dark);
+  font-weight: 600;
+  padding: 0.4rem 0.8rem;
+  border-radius: 4px;
+  display: inline-block;
+  margin-bottom: 10px;
+}
+
+.location-badge {
+  background-color: var(--accent-1);
+  color: var(--dark);
+  font-weight: 600;
+  padding: 0.4rem 0.8rem;
+  border-radius: 4px;
+  display: inline-block;
+  margin-bottom: 10px;
+}
+
+/* Section headings */
+.section-heading {
+  position: relative;
+  padding-bottom: 10px;
+  margin-bottom: 30px;
+  color: var(--primary);
+}
+
+.section-heading::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 80px;
+  height: 3px;
+  background-color: var(--accent-2);
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .hero h1 {
+    font-size: 2.2em;
+  }
+  
+  .hero p {
+    font-size: 1.1em;
+  }
+}
